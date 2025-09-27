@@ -25,8 +25,8 @@ const Collections = () => {
     {
       id: 1,
       title: "Arctic Minimalism",
-      image: Img1,
-      sketch: Img_1, // Example sketch URL
+      image: "https://images.pexels.com/photos/157675/fashion-men-s-individuality-black-and-white-157675.jpeg",
+      sketch: "https://tse4.mm.bing.net/th/id/OIP.l1XUX9lfPvQg2rzjk2uroAHaKZ?rs=1&pid=ImgDetMain&o=7&rm=3", // Example sketch URL
       moodboard: "Inspired by the pristine beauty of arctic landscapes and the serene simplicity of ice formations. This collection captures the essence of minimalism while maintaining functionality for the modern professional.",
       colorScheme: ["#1e293b", "#f8fafc", "#64748b", "#94a3b8"],
       materials: ["Organic Cotton", "Merino Wool", "Recycled Polyester", "Bamboo Fiber"],
